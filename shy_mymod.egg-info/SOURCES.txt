@@ -1,0 +1,9 @@
+README.md
+setup.py
+shy_mymod/__init__.py
+shy_mymod/client.py
+shy_mymod/server.py
+shy_mymod.egg-info/PKG-INFO
+shy_mymod.egg-info/SOURCES.txt
+shy_mymod.egg-info/dependency_links.txt
+shy_mymod.egg-info/top_level.txt
